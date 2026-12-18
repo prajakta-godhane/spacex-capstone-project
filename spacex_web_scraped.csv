@@ -1,0 +1,57 @@
+Flight No.,Launch site,Payload,Payload mass,Orbit,Customer,Launch outcome,Version Booster,Booster landing,Date,Time
+1,CCAFS,Dragon Spacecraft Qualification Unit,,LEO,SpaceX,Success,F9 v1.07B0003.1,Failure,4 June 2010,18:45
+2,CCAFS,Dragon,,LEO,NASA,Success,F9 v1.07B0004.1,Failure,8 December 2010,15:43
+3,CCAFS,Dragon,525,LEO,NASA,Success,F9 v1.07B0005.1,No,22 May 2012,07:44
+4,CCAFS,SpaceX CRS-1,4700,LEO,NASA,Success,F9 v1.07B0006.1,No attempt,8 October 2012,00:35
+5,CCAFS,SpaceX CRS-2,4877,LEO,NASA,Success,F9 v1.07B0007.1,No,1 March 2013,15:10
+6,VAFB,CASSIOPE,500,Polar orbit,MDA,Success,F9 v1.17B1003,Uncontrolled,29 September 2013,16:00
+7,CCAFS,SES-8,3170,GTO,SES,Success,F9 v1.1,No,3 December 2013,22:41
+8,CCAFS,Thaicom 6,3325,GTO,Thaicom,Success,F9 v1.1,No,6 January 2014,22:06
+9,Cape Canaveral,SpaceX CRS-3,2296,LEO,NASA,Success,F9 v1.1,Controlled,18 April 2014,19:25
+10,Cape Canaveral,Orbcomm-OG2,1316,LEO,Orbcomm,Success,F9 v1.1,Controlled,14 July 2014,15:15
+11,Cape Canaveral,AsiaSat 8,4535,GTO,AsiaSat,Success,F9 v1.1,No,5 August 2014,08:00
+12,Cape Canaveral,AsiaSat 6,4428,GTO,AsiaSat,Success,F9 v1.1[,No,7 September 2014,05:00
+13,Cape Canaveral,SpaceX CRS-4,2216,LEO,NASA,Success,F9 v1.1[,Uncontrolled,21 September 2014,05:52
+14,Cape Canaveral,SpaceX CRS-5,2395,LEO,NASA,Success,F9 v1.1[,Failure ,10 January 2015,09:47
+15,Cape Canaveral,DSCOVR,570,HEO,USAF,Success,F9 v1.1[,Controlled,11 February 2015,23:03
+16,Cape Canaveral,ABS-3A,4159,GTO,ABS,Success,F9 v1.1[,No,2 March 2015,03:50
+17,Cape Canaveral,SpaceX CRS-6,1898,LEO,NASA,Success,F9 v1.1[,Failure,14 April 2015,20:10
+18,Cape Canaveral,TürkmenÄlem 52°E / MonacoSAT,4707,GTO,,Success,F9 v1.1[,No,27 April 2015,23:03
+19,Cape Canaveral,SpaceX CRS-7,1952,LEO,NASA,Failure,F9 v1.1[,Precluded,28 June 2015,14:21
+20,Cape Canaveral,Orbcomm-OG2,2034,LEO,Orbcomm,Success,F9 FT[,Success,22 December 2015,01:29
+21,VAFB,Jason-3,553,LEO,NASA,Success,F9 v1.1[,Failure,17 January 2016,18:42
+22,Cape Canaveral,SES-9,5271,GTO,SES,Success,F9 FT[,Failure,4 March 2016,23:35
+23,Cape Canaveral,SpaceX CRS-8,3136,LEO,NASA,Success,F9 FT[,Success,8 April 2016,20:43
+24,Cape Canaveral,JCSAT-14,4696,GTO,SKY Perfect JSAT Group,Success,F9 FT[,Success,6 May 2016,05:21
+25,Cape Canaveral,Thaicom 8,3100,GTO,Thaicom,Success,F9 FT[,Success,27 May 2016,21:39
+26,Cape Canaveral,ABS-2A,3600,GTO,ABS,Success,F9 FT[,Failure,15 June 2016,14:29
+27,Cape Canaveral,SpaceX CRS-9,2257,LEO,NASA,Success,F9 FT[,Success,18 July 2016,04:45
+28,Cape Canaveral,JCSAT-16,4600,GTO,SKY Perfect JSAT Group,Success,F9 FT[,Success,14 August 2016,05:26
+29,VAFB,Iridium NEXT,9600,Polar,Iridium Communications,Success,F9 FT[,Success,14 January 2017,17:54
+30,KSC,SpaceX CRS-10,2490,LEO,NASA,Success,F9 FT[,Success,19 February 2017,14:39
+31,KSC,EchoStar 23,5600,GTO,EchoStar,Success,F9 FT[,No,16 March 2017,06:00
+32,KSC,SES-10,5300,GTO,SES,Success,F9 FT♺[,Success,30 March 2017,22:27
+33,KSC,NROL-76,,LEO,NRO,Success,F9 FT[,Success,1 May 2017,11:15
+34,KSC,Inmarsat-5 F4,6070,GTO,Inmarsat,Success,F9 FT[,No,15 May 2017,23:21
+35,KSC,SpaceX CRS-11,2708,LEO,NASA,Success,F9 FT[,Success,3 June 2017,21:07
+36,KSC,BulgariaSat-1,3669,GTO,Bulsatcom,Success,F9 FTB1029.2,Success,23 June 2017,19:10
+37,VAFB,Iridium NEXT,9600,LEO,Iridium Communications,Success,F9 FT[,Success,25 June 2017,20:25
+38,KSC,Intelsat 35e,6761,GTO,Intelsat,Success,F9 FT[,No,5 July 2017,23:38
+39,KSC,SpaceX CRS-12,3310,LEO,NASA,Success,F9 B4[,Success,14 August 2017,16:31
+40,VAFB,Formosat-5,475,SSO,NSPO,Success,F9 FT[,Success,24 August 2017,18:51
+41,KSC,Boeing X-37B,4990,LEO,USAF,Success,F9 B4[,Success,7 September 2017,14:00
+42,VAFB,Iridium NEXT,9600,Polar,Iridium Communications,Success,F9 B4[,Success,9 October 2017,12:37
+43,KSC,SES-11,5200,GTO,SES S.A.,Success,F9 FTB1031.2,Success,11 October 2017,22:53:00
+44,KSC,Koreasat 5A,3500,GTO,KT Corporation,Success,F9 B4[,Success,30 October 2017,19:34
+45,Cape Canaveral,SpaceX CRS-13,2205,LEO,NASA,Success,F9 FTB1035.2,Success,15 December 2017,15:36
+46,VAFB,Iridium NEXT,9600,Polar,Iridium Communications,Success,F9 FTB1036.2,Controlled,23 December 2017,01:27
+47,CCAFS,Zuma,,LEO,Northrop Grumman,Success,F9 B4[,Success,8 January 2018,01:00
+48,CCAFS,GovSat-1,4230,GTO,SES,Success,F9 FTB1032.2,Controlled,31 January 2018,21:25
+49,VAFB,Paz,2150,SSO,Hisdesat,Success,F9 FTB1038.2,No,22 February 2018,14:17
+50,CCAFS,Hispasat 30W-6,6092,GTO,Hispasat,Success,F9 B4[,No attempt,6 March 2018,05:33
+51,VAFB,Iridium NEXT,9600,Polar,Iridium Communications,Success,F9 B4B1041.2,No attempt,30 March 2018,14:14
+52,CCAFS,SpaceX CRS-14,2647,LEO,NASA,Success,F9 B4B1039.2,No,2 April 2018,20:30
+53,CCAFS,Transiting Exoplanet Survey Satellite,362,HEO,NASA,Success,F9 B4[,Success,18 April 2018,22:51
+54,KSC,Bangabandhu-1,3600,GTO,Thales-Alenia,Success,F9 B5311B1046.1,Success,11 May 2018,20:14
+55,VAFB,Iridium NEXT,6460,Polar,Iridium Communications,Success,F9 B4B1043.2,No,22 May 2018,19:47
+56,CCAFS,SES-12,5384,GTO,SES,Success,F9 B4B1040.2,No,4 June 2018,04:45

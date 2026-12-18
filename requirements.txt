@@ -1,0 +1,16 @@
+numpy
+pandas
+scikit-learn<1.7
+scipy==1.18.1
+plotly
+dash
+requests
+beautifulsoup4
+lxml
+folium
+sqlalchemy
+ipykernel
+ipython-sql
+matplotlib
+seaborn
+nbconvert
